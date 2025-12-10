@@ -1,0 +1,44 @@
+{
+  "best_k": 3,
+  "silhouette": 0.592454321551747,
+  "global_rmse": 141.49428005871528,
+  "cluster_rmse": 141.99779847566938,
+  "n_rows": 250000,
+  "features": [
+    "state",
+    "city",
+    "locality",
+    "property_type",
+    "furnished_status",
+    "size_in_sqft",
+    "bhk",
+    "year_built",
+    "floor_no",
+    "total_floors",
+    "age_of_property",
+    "amenities_count",
+    "amenity__clubhouse",
+    "amenity__garden",
+    "amenity__gym",
+    "amenity__playground",
+    "amenity__pool"
+  ],
+  "amenities_vocab_size": 5,
+  "cluster_meta": {
+    "0": {
+      "n_train": 66765,
+      "n_test": 16691,
+      "rmse_test": 141.65652028466417
+    },
+    "1": {
+      "n_train": 66573,
+      "n_test": 16644,
+      "rmse_test": 142.16410045975485
+    },
+    "2": {
+      "n_train": 66662,
+      "n_test": 16665,
+      "rmse_test": 142.17290071407862
+    }
+  }
+}

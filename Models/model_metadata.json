@@ -1,0 +1,24 @@
+{
+  "features": [
+    "state",
+    "city",
+    "locality",
+    "property_type",
+    "furnished_status",
+    "size_in_sqft",
+    "bhk",
+    "year_built",
+    "floor_no",
+    "total_floors",
+    "age_of_property",
+    "amenities_count",
+    "amenity__clubhouse",
+    "amenity__garden",
+    "amenity__gym",
+    "amenity__playground",
+    "amenity__pool"
+  ],
+  "dv_feature_count": 580,
+  "test_rmse": 141.54444100697313,
+  "n_rows": 250000
+}
